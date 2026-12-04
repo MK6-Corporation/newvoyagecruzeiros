@@ -1,0 +1,19 @@
+VÍDEOS DA LANDING PAGE NEW VOYAGES CRUZEIROS
+MP4 (H.264), sem áudio, até ~8 MB cada. Use exatamente estes nomes.
+Enquanto o vídeo não existir, aparece a foto. Quando existir, ele toca por cima dela.
+
+TOPO (horizontal 16:9, 1920x1080):
+  hero.mp4
+
+OFERTAS (horizontal, 1280x1024 ou 1280x720). Nomes definidos em js/pacotes.js:
+  pacote-msc-virtuosa.mp4
+  pacote-msc-divina.mp4
+  pacote-costa-diadema-brasil.mp4
+  pacote-costa-travessia.mp4
+  pacote-grandeur-caribe.mp4
+
+EXPERIÊNCIA (vertical 9:16, 720x1280, formato Reels):
+  experiencia-1.mp4  (A bordo)
+  experiencia-2.mp4  (Destinos)
+  experiencia-3.mp4  (Em família)
+  experiencia-4.mp4  (Expedição)
