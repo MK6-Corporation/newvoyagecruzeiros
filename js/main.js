@@ -468,7 +468,7 @@ const NV_CREDITOS = {
     const a = e.target.closest("[data-abrir-form]");
     if (a) { e.preventDefault(); abrirModal({ pacote: a.dataset.pacote, destino: a.dataset.destino }); return; }
     if (e.target.closest("[data-fechar-form]")) { fecharModal(); return; }
-    if (e.target.closest("[data-whatsapp-direto]")) { e.preventDefault(); window.open(`https://wa.me/${NV_CONFIG.whatsapp}`, "_blank", "noopener"); }
+    if (e.target.closest("[data-whatsapp-direto]")) { e.preventDefault(); if (typeof window.fbq === "function") window.fbq("track", "Contact"); window.open(`https://wa.me/${NV_CONFIG.whatsapp}`, "_blank", "noopener"); }
   });
 
   document.addEventListener("keydown", (e) => {
